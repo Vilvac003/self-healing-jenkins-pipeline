@@ -2,27 +2,20 @@
 
 ## Introduction
 
-TODO Describe what your plugin does here
+The **selfheal-plugin** is a Jenkins plugin that introduces *self-healing capabilities* into Jenkins Pipelines. Its purpose is to improve the reliability and resilience of CI/CD processes by automatically detecting failures, classifying errors, and applying recovery strategies without requiring manual intervention.
+
+The plugin is built around proven *resilience patterns*:
+- **Retry** – automatically re-executes transiently failing steps
+- **Circuit Breaker** – isolates repeatedly failing external services
+- **Dead Letter Channel** – safely captures failed steps for later inspection
+- **Compensating Transaction** – executes rollback actions to restore a consistent system state
+
+By integrating directly into the Jenkins Pipeline Execution Engine, the selfheal-plugin transforms Jenkins from a reactive tool into a more autonomous, self-regenerating CI/CD platform.
+
+---
 
 ## Getting started
 
-TODO Tell users how to configure your plugin here, include screenshots, pipeline examples and 
-configuration-as-code examples.
-
-## Issues
-
-TODO Decide where you're going to host your issues, the default is Jenkins JIRA, but you can also enable GitHub issues,
-If you use GitHub issues there's no need for this section; else add the following line:
-
-Report issues and enhancements in the [Jenkins issue tracker](https://issues.jenkins.io/).
-
-## Contributing
-
-TODO review the default [CONTRIBUTING](https://github.com/jenkinsci/.github/blob/master/CONTRIBUTING.md) file and make sure it is appropriate for your plugin, if not then add your own one adapted from the base file
-
-Refer to our [contribution guidelines](https://github.com/jenkinsci/.github/blob/master/CONTRIBUTING.md)
-
-## LICENSE
-
-Licensed under MIT, see [LICENSE](LICENSE.md)
-
+1. Build or download the plugin (`.hpi` file).
+2. In Jenkins, navigate to **Manage Jenkins → Manage Plugins → Advanced**.
+3. Upload the plugin and restart Jenkins.
